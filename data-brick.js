@@ -1,0 +1,30 @@
+// Bricks and blocks on Wikidata (CC0) with Wikipedia articles in at least 2 languages, gathered 14 December 2026. Pictures: Wikimedia Commons.
+// [name, Wikidata id without Q, year, Commons picture, English Wikipedia title, Wikipedia languages, extra (formula, atomic number or code), number (speakers), country or region, field, invented by , made from , used for]
+(window.EDU = window.EDU || {})["brick"] = [
+["mudbrick",2090236,0,"Milyanfan-adobe-bricks-8038.jpg","Mudbrick",46,"",0,"","air-dried brick|building material","" ,"straw|sand|clay" ,""],
+["adobe",183496,0,"Milyanfan-adobe-bricks-8038.jpg","Adobe",41,"",0,"","air-dried brick|building material","" ,"loam" ,""],
+["glass brick",1529373,0,"Glasblock Sverige 2014d.jpg","Glass brick",21,"",0,"","brick|architectural glass","" ,"glass" ,"glass-concrete construction"],
+["clinker brick",970812,0,"Klinkerfassade.jpg","Clinker brick",19,"",0,"","vitrified brick","" ,"" ,""],
+["fire brick",1369000,0,"Fotothek df n-34 0000101 Feuerungs- und Industrieofenbauer.jpg","Fire brick",18,"",0,"","brick","" ,"" ,""],
+["Roman brick",1055957,0,"OpusSpicatumRomaMercatiTraianei.jpg","Roman brick",15,"",0,"","brick","" ,"" ,""],
+["calcium silicate brick",1284824,0,"Brick.jpg","Calcium silicate brick",6,"",0,"","brick","" ,"limestone|sand" ,""],
+["perforated brick",1867473,0,"Fireproof construction for houses and other buildings at moderate cost.jpg","Structural clay tile",5,"",0,"","brick|building material","" ,"clay" ,""],
+["ventilation block",18472363,0,"Cobogó.jpg","Cobogó",5,"",0,"","perforated block|architectural element|concrete block|building material","" ,"ceramic|glass|concrete" ,""],
+["Lakhori bricks",48730201,0,"By-ibneazhar-aik-kos-monument-lahore-pakistan-1 15978367131 o 20.jpg","Lakhori bricks",3,"",0,"","architectural element|adobe","" ,"" ,""],
+["Baumberger Kalksandstein",811527,0,"Wand in de groeve, gelegen in Munsterland, in de omgeving van de plaats Havixbeck - Unknown - 20379765 - RCE.jpg","",3,"",0,"","calcium silicate brick|material","" ,"" ,""],
+["calcium silicate brick",61270797,1880,"Cegła silikatowa (murowana ściana).jpg","",3,"",0,"","brick|artificial stone","Wilhelm Michaëlis" ,"lime|sand|water" ,""],
+["brick stamp",198731,0,"A.Lucke Parey a-E Rathenow.jpg","",3,"",0,"","stamp|brick","" ,"" ,""],
+["facing brick",2514160,0,"","",3,"",0,"","brick","" ,"" ,""],
+["Dutch brick",15809432,0,"Baksteen met ingekrast bouwjaar- 1874, zit in de voorgevel naast het risaliet - Zuidhorn - 20388200 - RCE.jpg","Dutch brick",3,"",0,"","brick|building material","" ,"loam" ,""],
+["yellow brick pavers of Sofia",153767,0,"Bulevard Car Osvoboditel 2009 20090405 001.JPG","",3,"",0,"","brick","" ,"" ,""],
+["engineering brick",5377879,0,"Wolverton Viaduct carrying train on West Coast Main Line.jpg","Engineering brick",3,"",0,"","brick","" ,"" ,""],
+["London stock brick",6671147,0,"London stock bricks.jpg","London stock brick",2,"",0,"United Kingdom","brick","" ,"" ,""],
+["Copilit",105560692,0,"","",2,"",0,"","glass brick","" ,"" ,""],
+["Helsingborg brick",10520577,0,"Helsingborgstegel Sankt Thomas Vallingby.JPG","",2,"",0,"","brick","" ,"" ,""],
+["Staffordshire blue brick",7596719,0,"Holy Trinity Church, Newcastle-under-Lyme by Colin Park geograph 5218447 (cropped 1).jpg","Staffordshire blue brick",2,"",0,"United Kingdom","brick","" ,"" ,""],
+["brick",13174712,0,"Mattone - cotto ferrarese - Ferrara.jpg","",2,"",0,"","brick","" ,"" ,""],
+["Cream City brick",5183349,0,"FHDayHouse-Milw-Apr09.jpg","Cream City brick",2,"",0,"","brick","" ,"" ,""],
+["bluish brick",133871483,0,"青磚 - Gateway in Hong Kong Park (cropped).jpg","",2,"",0,"","brick","" ,"clay" ,""],
+["hollow brick",112567701,0,"","",2,"",0,"","brick","" ,"" ,""],
+["scoria brick",126210086,0,"Whitby Scoria Bricks 2.jpg","Scoria brick",2,"",0,"United Kingdom","brick","" ,"slag" ,""]
+];
